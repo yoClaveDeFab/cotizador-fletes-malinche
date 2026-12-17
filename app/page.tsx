@@ -6,7 +6,7 @@ export default function Page() {
     <div className="min-h-dvh">
       <header className="relative isolate overflow-hidden bg-ink text-ink-foreground">
         <Image
-          src="/images/malinche-carretera.png"
+          src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/malinche-carretera.png`}
           alt=""
           fill
           priority

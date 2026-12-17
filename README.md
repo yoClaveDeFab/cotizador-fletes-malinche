@@ -1,5 +1,7 @@
 # Cotizador de Fletes Malinche
 
+**Úsala aquí:** https://yoclavedefab.github.io/cotizador-fletes-malinche/
+
 App web de una sola pantalla para cotizar fletes desde Puebla. Es el Caso 3 de la Sesión 24 del Diplomado Liderazgo Estratégico con IA y Ciencia de Datos (UDLAP), hecha con v0 sin programar. Empresa y datos ficticios.
 
 ## Qué hace
@@ -27,3 +29,13 @@ pnpm dev
 ```
 
 Las reglas del negocio (rutas, casetas, precio del diésel, márgenes) viven en `lib/cotizador.ts`.
+
+## Publicarla en GitHub Pages
+
+La app se exporta como sitio estático. Las fuentes IBM Plex se sirven desde el propio sitio.
+
+```bash
+PAGES_BASE_PATH=/cotizador-fletes-malinche pnpm build
+```
+
+El resultado queda en `out/` y se publica en la rama `gh-pages`.
