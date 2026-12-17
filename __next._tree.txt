@@ -1,0 +1,11 @@
+:HL["/cotizador-fletes-malinche/_next/static/chunks/2d0e-vheqv9gk.css","style"]
+:HL["/cotizador-fletes-malinche/_next/static/media/ibm_plex_mono_latin_400_normal-s.p.214ia-gzzus7d.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/cotizador-fletes-malinche/_next/static/media/ibm_plex_mono_latin_500_normal-s.p.16gqt2n49kbz0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/cotizador-fletes-malinche/_next/static/media/ibm_plex_mono_latin_600_normal-s.p.12vyj4yy1sklu.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/cotizador-fletes-malinche/_next/static/media/ibm_plex_mono_latin_700_normal-s.p.2pqe4-4lc1h3i.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/cotizador-fletes-malinche/_next/static/media/ibm_plex_sans_latin_400_normal-s.p.1xf5nwxyfigak.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/cotizador-fletes-malinche/_next/static/media/ibm_plex_sans_latin_500_normal-s.p.2i4a1iuj6lbvw.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/cotizador-fletes-malinche/_next/static/media/ibm_plex_sans_latin_600_normal-s.p.2ovda_azncp9b.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/cotizador-fletes-malinche/_next/static/media/ibm_plex_sans_latin_700_normal-s.p.3cj1z__33gk9h.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"NAB8SVwYMvlbISq_QCeC_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
